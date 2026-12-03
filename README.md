@@ -14,7 +14,7 @@ Apresenta o desempenho e a concentração do faturamento entre produtos, cliente
 
 **3. Análise Temporal:** \
 Apresenta a evolução do faturamento ao longo do tempo, permitindo acompanhar os resultados mensais, a quantidade de vendas e o comportamento do ticket médio.
-![Dashboard - Análise Temporal](Imagens/Analise_Temporal.png)
+![Dashboard - Análise Temporal](Imagens/AnaliseTemporal.png)
 
 **Principais Indicadores e Insights**
 
