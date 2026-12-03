@@ -48,6 +48,3 @@ join vendedores f
 on v.id_vendedor = f.id_vendedor
 group by f.nome, f.id_vendedor
 order by faturamento_vendedor desc;
-
-
-
