@@ -4,16 +4,16 @@ Projeto de análise de vendas utilizando MySQL e Power BI, com consultas SQL, in
 **Dashboard Power BI** \
 O projeto conta com três páginas de análise, desenvolvidas no Power BI para facilitar a visualização dos indicadores e a identificação de padrões de desempenho nas vendas.
 
-**1. Visão Geral:** \
-Apresenta os principais indicadores de desempenho, incluindo faturamento total, quantidade de vendas, unidades comercializadas e ticket médio, além da distribuição do faturamento por diferentes dimensões comerciais.
+**1. Análise Geral:** \
+Apresenta os principais indicadores de desempenho, incluindo faturamento total, quantidade de transações, unidades vendidas e ticket médio. Também permite analisar o faturamento por produto, vendedor, cliente, categoria e região, além de comparar a quantidade de unidades vendidas por produto e o ticket médio por vendedor.
 ![Dashboard - Visão Geral](Imagens/Analise-Geral.png)
 
 **2. Análise Comercial:** \
-Apresenta o desempenho e a concentração do faturamento entre produtos, clientes e vendedores, permitindo identificar os principais responsáveis pela geração de receita.
+Apresenta o desempenho comercial e a concentração do faturamento entre produtos, clientes e vendedores. Por meio de rankings dos cinco principais participantes e indicadores de participação na receita, permite identificar os grupos com maior contribuição para o faturamento e avaliar o nível de concentração em cada dimensão.
 ![Dashboard - Análise Comercial](Imagens/Analise-Comercial.png)
 
 **3. Análise Temporal:** \
-Apresenta a evolução do faturamento ao longo do tempo, permitindo acompanhar os resultados mensais, a quantidade de vendas e o comportamento do ticket médio.
+Apresenta a evolução do desempenho comercial ao longo do tempo, permitindo acompanhar o faturamento mensal, a quantidade de transações, o volume de unidades vendidas e o comportamento do ticket médio. Também destaca o mês de maior faturamento, seu valor recorde e sua participação na receita total da empresa.
 ![Dashboard - Análise Temporal](Imagens/Analise-Temporal.png)
 
 **Principais Indicadores e Insights**
