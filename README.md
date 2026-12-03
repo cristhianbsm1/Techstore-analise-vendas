@@ -6,15 +6,15 @@ O projeto conta com três páginas de análise, desenvolvidas no Power BI para f
 
 **1. Visão Geral:** \
 Apresenta os principais indicadores de desempenho, incluindo faturamento total, quantidade de vendas, unidades comercializadas e ticket médio, além da distribuição do faturamento por diferentes dimensões comerciais.
-![Dashboard - Visão Geral](Imagens/Analise Geral.png)
+![Dashboard - Visão Geral](Imagens/Analise_Geral.png)
 
 **2. Análise Comercial:** \
 Apresenta o desempenho e a concentração do faturamento entre produtos, clientes e vendedores, permitindo identificar os principais responsáveis pela geração de receita.
-![Dashboard - Análise Comercial](Imagens/Analise Comercial.png)
+![Dashboard - Análise Comercial](Imagens/Analise_Comercial.png)
 
 **3. Análise Temporal:** \
 Apresenta a evolução do faturamento ao longo do tempo, permitindo acompanhar os resultados mensais, a quantidade de vendas e o comportamento do ticket médio.
-![Dashboard - Análise Temporal](Analise Temporal.png)
+![Dashboard - Análise Temporal](Analise_Temporal.png)
 
 **Principais Indicadores e Insights**
 
