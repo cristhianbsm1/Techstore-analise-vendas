@@ -1,4 +1,4 @@
-**Techstore-analise-vendas** \
+**Techstore - Análise de Vendas** \
 Projeto de análise de vendas utilizando MySQL e Power BI, com consultas SQL, indicadores de desempenho, análise de faturamento e dashboard interativo para apoiar a tomada de decisões de negócio.
 
 **Dashboard Power BI** \
@@ -38,7 +38,7 @@ Apresenta a evolução do desempenho comercial ao longo do tempo, permitindo aco
 
 - **Produtos**
   - o Notebook Dell Inspiron liderou o faturamento individual entre os produtos, totalizando R$ 472.360,00 (37,69% da receita). Registrou 50 transações, nas quais foram comercializadas 146 unidades, uma média de unidades por venda, 18,90% superior a da empresa, embora o preço anunciado fosse de R$3.500, considerando descontos, promoções e possíveis alterações de preço ao longo do período, o valor médio efetivamente cobrado por unidade foi de R$3.235. O ticket médio por transação foi de R$9.447. Seu destaque está na combinação entre o alto valor médio por unidade e o volume de unidades comercializadas por transação, resultando em um ticket médio elevado.
-  - Notebook Lenovo IdeaPad ficou em segundo lugar, com R$ 290.560 (23,18% da receita). Também registrou 50 transações, mas apresentou uma media de unidades por venda 32% inferior a do Dell Inspiron. Além disso, seu valor médio por unidade foi 8,37% menor, resultando em um ticket médio por transação 38,48% inferior. Essa combinação ajuda a explicar a diferença de faturamento entre os dois produtos.   
+  - Notebook Lenovo IdeaPad ficou em segundo lugar, com R$ 290.560 (23,18% da receita). Também registrou 50 transações, mas apresentou uma média de unidades por venda 32% inferior a do Dell Inspiron. Além disso, seu valor médio por unidade foi 8,37% menor, resultando em um ticket médio por transação 38,48% inferior. Essa combinação ajuda a explicar a diferença de faturamento entre os dois produtos.   
   -  Os três produtos com maior faturamento representam 30% da base e geram 70,75% da receita, indicando uma alta concentração entre os principais produtos.
 
 - **Vendedores**
